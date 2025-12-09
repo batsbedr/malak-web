@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>مجلات العالم</title>
+<style>
+    body {
+        background-color: #ffc6e5;
+        font-family: "Cairo", sans-serif;
+        color: black;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 30px;
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    .btn {
+        display: block;
+        width: 250px;
+        margin: 15px auto;
+        padding: 15px;
+        background: white;
+        color: black;
+        border-radius: 12px;
+        font-size: 22px;
+        cursor: pointer;
+        border: 2px solid #ff9ecb;
+        transition: 0.3s;
+        font-weight: 600;
+    }
+
+    .btn:hover {
+        transform: scale(1.07);
+        background-color: #ffe6f2;
+    }
+
+    .box {
+        width: 85%;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        border: 3px solid #ff9ecb;
+        display: none;
+        font-size: 20px;
+        line-height: 1.9;
+    }
+
+    .closeBtn {
+        margin-top: 15px;
+        background: #ff9ecb;
+        padding: 10px 20px;
+        border: none;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+        color: black;
+        font-weight: bold;
+    }
+
+    .closeBtn:hover {
+        background: #ff7fb8;
+    }
+</style>
+</head>
+<body>
+
+<h1>مجلات العالم – الأسعار</h1>
+
+<button class="btn" onclick="showBox('prices')">الأسعار ✨</button>
+<button class="btn" onclick="showBox('rules')">التعليمات 💐</button>
+<button class="btn" onclick="showBox('challenges')">التحديات 🎉</button>
+
+<!-- الأسعار -->
+<div class="box" id="prices">
+    <h2>الأسعار ✨</h2>
+    مجل Vipح ب (7000)✨💐 <br>
+    مجله عادي مقاس صفحه كامله (3000)💐<br>
+    مجله صفحتين الى اربع صف (4000)✨<br>
+    مجله من اربعه الى سته (6000) 💐<br>
+    مجله مع هدايا بسيطه جدا جدا (5000) ✨<br>
+    مجله انيق بدون هدايا (6000) 💐<br>
+    تعبير تحب اكمله لك (3000)✨<br>
+    نص على الجهاز تحويله الى نص على ورقه (5000)💐<br>
+    مجل حجز بأقرب وقت (4000)✨
+    <br><br>
+    <button class="closeBtn" onclick="hideBox('prices')">إغلاق</button>
+</div>
+
+<!-- التعليمات -->
+<div class="box" id="rules">
+    <h2>التعليمات ✨💐</h2>
+    1. ممنوع الأكل حتى لو وجبات خفيفه ✨💐<br>
+    2. ممنوع التحدث مع أحد آخر و بني آدم يشرح لك المجلات<br>
+    3. اذا استلمت طلبك و عدّت خمس دقائق بدون ما تفتحها ناخذ الطلب و نرجع الفلوس و نخبيه عندنا ✨💐<br>
+    4. يرجى إعادة الطلب اذا كان عادي، لكن إذا كان VIح يختار اللي يشتيه 💐✨<br>
+    5. إذا لقينا واحد من الناس رامي المجل على الأرض:  
+       ناخذ المجل و نسأل صاحب المجل (هل تم قراءته بالكامل؟)  
+       وبعدها يتم إعادة بيعه مره أخرى ✨💐<br><br>
+    على أي استفسار تعال المحل  
+    <br><br>
+    <button class="closeBtn" onclick="hideBox('rules')">إغلاق</button>
+</div>
+
+<!-- التحديات -->
+<div class="box" id="challenges">
+    <h2>التحديات 🎮✨</h2>
+
+    <h3>الأولاد 👦🏻👱🏻‍♂</h3>
+    سوي عشرين ضغط مقابل تخفيض على حسب 🏃💪  
+    وفي تحديات أخرى 🦸🏻
+
+    <br><br>
+
+    <h3>البنات 👧🏻👱🏻‍♀</h3>
+    لازم ترسمي رسمة حلوة خلال عشرين ثانية 🎨👩🏻‍🎨
+
+    <br><br>
+
+    <h3>البنات 🕵🏻‍♀</h3>
+    وفي تحديات أكثر ولا تنسي الانميشن في الأزرار ✨
+
+    <br><br>
+    <button class="closeBtn" onclick="hideBox('challenges')">إغلاق</button>
+</div>
+
+<script>
+function showBox(id) {
+    document.querySelectorAll(".box").forEach(b => b.style.display = "none");
+    document.getElementById(id).style.display = "block";
+}
+
+function hideBox(id) {
+    document.getElementById(id).style.display = "none";
+}
+</script>
+
+</body>
+</html>
